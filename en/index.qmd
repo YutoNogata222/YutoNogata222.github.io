@@ -81,7 +81,10 @@ include-in-header:
 
   <section id="news">
     <h2 class="anchored">News</h2>
-    <ul class="news-list"><li><time datetime="2026-11-11" class="date">11 November 2026</time> Website updated.</li></ul>
+    <ul class="news-list">
+      <li><time datetime="2026-12-16" class="date">16 December 2026</time> On 17 December at 11:30 JST, I will give a talk at the RIMS Joint Research workshop “Research on finite groups, algebraic combinatorics, and vertex algebras” at Kyoto University. <a class="inline-link text-nowrap" href="https://drive.google.com/file/d/1GK_e7pnutXz34Lj2zTKPL4k4WDmUi93n/view?usp=drivesdk" target="_blank" rel="noopener">Slides PDF</a></li>
+      <li><time datetime="2026-11-11" class="date">11 November 2026</time> Website updated.</li>
+    </ul>
   </section>
 
   <section id="publications">
@@ -118,6 +121,32 @@ include-in-header:
       <summary>Works</summary>
       <div class="details-body">
         <div id="publication-list">
+
+          <div class="entry publication-entry" data-arxiv-date="2026-12-14" data-paper-date="" data-paper-status="preprint">
+            <div class="entry-label">Preprint</div>
+            <div class="entry-title">Skew braces with trivial automorphism group</div>
+            <div class="entry-meta">Yuto Nogata</div>
+            <div class="version-block">
+              <div class="version-title">Preprint version</div>
+              <p>arXiv:2612.21389, submitted 14 December 2026.</p>
+            </div>
+            <div class="links">
+              <a class="button" href="https://arxiv.org/abs/2612.21389" target="_blank" rel="noopener">arXiv</a>
+            </div>
+          </div>
+
+          <div class="entry publication-entry" data-arxiv-date="2026-12-11" data-paper-date="" data-paper-status="preprint">
+            <div class="entry-label">Preprint</div>
+            <div class="entry-title">Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations</div>
+            <div class="entry-meta">Shintaro Mori, Yuto Nogata, and Haruto Saito</div>
+            <div class="version-block">
+              <div class="version-title">Preprint version</div>
+              <p>arXiv:2612.19215, submitted 11 December 2026.</p>
+            </div>
+            <div class="links">
+              <a class="button" href="https://arxiv.org/abs/2612.19215" target="_blank" rel="noopener">arXiv</a>
+            </div>
+          </div>
 
           <div class="entry publication-entry" id="o6-paper" data-arxiv-date="2026-11-10" data-paper-date="" data-paper-status="preprint"><div class="entry-label">Preprint</div><div class="entry-title">Maximal Triply Even Binary Codes from Elliptic Orthogonal Graphs</div><div class="entry-meta">Yusuke Kasai and Yuto Nogata</div><div class="version-block"><div class="version-title">Preprint version</div><p>arXiv:2611.13586, posted 10 November 2026.</p></div><div class="links"><a href="https://arxiv.org/abs/2611.13586" target="_blank" rel="noopener" class="button">arXiv</a></div></div><div class="entry publication-entry" data-arxiv-date="2026-04-28" data-paper-date="" data-paper-status="under-review">
             <div class="entry-label">Preprint</div>
@@ -244,7 +273,19 @@ include-in-header:
       <div class="details-body">
         <div id="talk-list">
 
-          <div class="entry talk-entry" data-date="2027-03-28"><div class="entry-label">Scheduled</div><div class="entry-title">Simple skew braces with trivial automorphism groups</div><div class="entry-meta">Meeting dates: 28–31 March 2027<br>Event: MSJ Spring Meeting 2027<br>Place: Shizuoka University, Hamamatsu Campus</div><div class="links"><a href="https://www.mathsoc.jp/activity/meeting/shizuoka27mar/index.html" target="_blank" rel="noopener" class="button">Meeting information</a></div></div><div class="entry talk-entry" data-date="2026-12-14"><div class="entry-label">Scheduled</div><div class="entry-title">Maximal Triply Even Binary Codes from Elliptic Orthogonal Polar Graphs</div><div class="entry-meta">Meeting dates: 14–17 December 2026<br>Event: RIMS Joint Research: Research on Finite Groups, Algebraic Combinatorics, and Vertex Algebras<br>Place: Research Institute for Mathematical Sciences, Kyoto University</div><div class="links"><a href="https://www.kurims.kyoto-u.ac.jp/kyoten/ja/workshop.html" target="_blank" rel="noopener" class="button">Meeting information</a></div></div><div class="entry talk-entry" data-date="2026-09-03"><div class="entry-title">Cyclotomic numbers of order <i>q</i> − 1 over 𝔽<sub><i>q</i><sup><i>r</i></sup></sub></div><div class="entry-meta">Date: 3 September 2026<br>Event: MSJ Autumn Meeting 2026<br>Place: Kobe University, Tsurukabuto 1st Campus</div><div class="links"><a href="https://drive.google.com/file/d/1iN84jB4-rhB31BQen5snLmo7M0BOTEcU/view?usp=sharing" target="_blank" rel="noopener" class="button">Slides PDF</a></div></div><div class="entry talk-entry" data-date="2026-03-25">
+          <div class="entry talk-entry" data-date="2027-03-28"><div class="entry-label">Scheduled</div><div class="entry-title">Simple skew braces with trivial automorphism groups</div><div class="entry-meta">Meeting dates: 28–31 March 2027<br>Event: MSJ Spring Meeting 2027<br>Place: Shizuoka University, Hamamatsu Campus</div><div class="links"><a href="https://www.mathsoc.jp/activity/meeting/shizuoka27mar/index.html" target="_blank" rel="noopener" class="button">Meeting information</a></div></div>
+
+          <div class="entry talk-entry" id="rims-2026" data-date="2026-12-17">
+            <div class="entry-label">Scheduled</div>
+            <div class="entry-title">Maximal Triply Even Binary Codes from Elliptic Orthogonal Polar Graphs</div>
+            <div class="entry-meta">Date and time: 17 December 2026, <span class="text-nowrap">11:30–12:20 JST</span><br>Event: RIMS Joint Research workshop “Research on finite groups, algebraic combinatorics, and vertex algebras”<br>Place: Room 420, Research Institute for Mathematical Sciences, Kyoto University</div>
+            <div class="links">
+              <a class="button" href="https://drive.google.com/file/d/1GK_e7pnutXz34Lj2zTKPL4k4WDmUi93n/view?usp=drivesdk" target="_blank" rel="noopener">Slides PDF</a>
+              <a class="button" href="https://sites.google.com/view/rims-fgacva2026/" target="_blank" rel="noopener">Programme</a>
+            </div>
+          </div>
+
+          <div class="entry talk-entry" data-date="2026-09-03"><div class="entry-title">Cyclotomic numbers of order <i>q</i> − 1 over 𝔽<sub><i>q</i><sup><i>r</i></sup></sub></div><div class="entry-meta">Date: 3 September 2026<br>Event: MSJ Autumn Meeting 2026<br>Place: Kobe University, Tsurukabuto 1st Campus</div><div class="links"><a href="https://drive.google.com/file/d/1iN84jB4-rhB31BQen5snLmo7M0BOTEcU/view?usp=sharing" target="_blank" rel="noopener" class="button">Slides PDF</a></div></div><div class="entry talk-entry" data-date="2026-03-25">
             <div class="entry-title">
               Group zeta functions and subgroup lattice isomorphism in semidirect products
             </div>
