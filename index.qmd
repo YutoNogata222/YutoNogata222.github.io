@@ -70,7 +70,7 @@ include-in-header:
       <div class="profile-gallery" role="group" aria-label="講演写真">
         <figure>
           <a class="profile-photo rims-photo no-external" href="images/rims-2026-12-17.webp" aria-label="写真を拡大">
-            <img src="images/rims-2026-12-17.webp" width="1477" height="1108" alt="京都大学数理解析研究所で楕円型直交極グラフから構成した符号について講演する野方雄斗">
+            <img class="img-fluid" src="images/rims-2026-12-17.webp" width="1477" height="1108" alt="京都大学数理解析研究所で楕円型直交極グラフから構成した符号について講演する野方雄斗">
           </a>
           <figcaption><a class="no-external" href="#rims-2026">京都大学数理解析研究所での講演（2026年12月17日）</a></figcaption>
         </figure>
@@ -368,4 +368,5 @@ include-in-header:
 
 </div>
 <script src="/site.js"></script>
+<script src="/profile-gallery.js"></script>
 ~~~
