@@ -42,6 +42,7 @@ include-in-header:
     <h2 class="anchored">プロフィール</h2>
 
 
+    <div class="profile-layout">
 <table class="profile-table caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -66,6 +67,23 @@ include-in-header:
 </tr>
 </tbody>
 </table>
+      <div class="profile-gallery" role="group" aria-label="講演写真">
+        <figure>
+          <a class="profile-photo rims-photo no-external" href="images/rims-2026-12-17.webp" aria-label="写真を拡大">
+            <img src="images/rims-2026-12-17.webp" width="1477" height="1108" alt="京都大学数理解析研究所で楕円型直交極グラフから構成した符号について講演する野方雄斗">
+          </a>
+          <figcaption><a class="no-external" href="#rims-2026">京都大学数理解析研究所での講演（2026年12月17日）</a></figcaption>
+        </figure>
+        <div class="photo-controls" hidden>
+          <button type="button" aria-label="前の写真">◀︎</button>
+          <span aria-live="polite" aria-atomic="true"></span>
+          <button type="button" aria-label="次の写真">▶︎</button>
+        </div>
+        <dialog class="photo-viewer" aria-label="講演写真">
+          <button type="button" aria-label="閉じる" autofocus>×</button>
+        </dialog>
+      </div>
+    </div>
 
   </section>
 
