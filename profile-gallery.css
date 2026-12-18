@@ -87,6 +87,47 @@
   right: 10px;
   font-size: 1.5rem;
 }
+@media (width > 760px) {
+  /* Align the table with the caption. Reserve a separate row for the arrows. */
+  .profile-layout { align-items: stretch; row-gap: 0; }
+  /* Distribute the spare height evenly while keeping first lines aligned. */
+  .profile-layout .profile-table,
+  .profile-layout .profile-table tbody { display: grid; }
+  .profile-layout .profile-table colgroup { display: none; }
+  .profile-layout .profile-table tr {
+    display: grid;
+    grid-template-columns: 25% minmax(0, 1fr);
+    align-content: center;
+  }
+  .profile-layout .profile-table tr:not(:last-child) { border-bottom-width: 1px; }
+  .profile-layout .profile-table :is(th, td) { border-bottom-width: 0; }
+  .profile-gallery {
+    display: grid;
+    grid-column: 2;
+    grid-row: 1 / 3;
+    grid-template-rows: subgrid;
+  }
+  .profile-gallery figure:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  /* Trim the space below the last line of text. */
+  .profile-gallery figcaption { margin-bottom: -.4em; }
+  .profile-photo {
+    position: relative;
+    width: 100%;
+    flex: 1 0 auto;
+  }
+  .profile-photo img { position: absolute; inset: 0; }
+  /* For taller tables, reveal more of the original photo vertically. */
+  .profile-photo.rims-photo img {
+    max-width: none;
+    width: 121.46%;
+    left: 61.3%;
+    transform: translateX(-61.3%);
+  }
+}
 @media (max-width: 760px) {
   .profile-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .profile-gallery { grid-row: 1; width: min(100%, 460px); justify-self: center; }
